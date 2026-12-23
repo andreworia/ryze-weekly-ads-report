@@ -1,7 +1,7 @@
 {
   "name": "ryze-weekly-ads-report",
   "displayName": "Weekly Ads Report for Ryze AI (Unofficial)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Unofficial plugin by Andrei P. Compares last week's ads with the week before and drafts a short update for a client or manager, from CSV exports or live data through the Ryze AI connector. Both skills only read data. The connector itself can also send messages, publish, delete, spend or refund money, and invite people in the accounts you connect; the README lists what it can do.",
   "author": {
     "name": "Andrei P.",

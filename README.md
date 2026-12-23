@@ -4,7 +4,7 @@ Ask Claude how your ads did last week and get a clear answer. This plugin compar
 
 It works with CSV exports, or with live data through the Ryze AI connector.
 
-**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. The connector it uses is run by Ryze AI.
+**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. The connector it uses is run by Ryze AI. The Ryze AI name and the logo in the icon belong to Ryze AI.
 
 ## Skills
 
