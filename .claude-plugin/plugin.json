@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Weekly ads report for Claude from Ryze AI. Compares last week with the week before across Google Ads, Meta Ads and other ad platforms, explains what changed, and drafts a short update for a client or manager. Works from live data through the Ryze connector or from CSV exports. The skills only read data and never change an ad account.",
   "author": {
-    "name": "Ryze AI",
+    "name": "Andrei P.",
     "url": "https://www.get-ryze.ai"
   },
   "homepage": "https://www.get-ryze.ai",
