@@ -4,7 +4,7 @@ Ask Claude how your ads did last week and get a clear answer. This plugin compar
 
 It works with CSV exports, or with live data from ad accounts connected in Ryze AI.
 
-**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. It connects to a server that Ryze AI runs. The Ryze AI name and the logo in the icon belong to Ryze AI.
+**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. It connects to a server that Ryze AI runs. The Ryze AI name belongs to Ryze AI.
 
 ## Skills
 
