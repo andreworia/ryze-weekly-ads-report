@@ -1,6 +1,6 @@
 {
   "name": "weekly-ads-report",
-  "displayName": "Weekly Ads Report (works with Ryze AI)",
+  "displayName": "Weekly Ads Report",
   "version": "1.0.5",
   "description": "Compares last week's ads with the week before and drafts a short update for a client or manager. Made by Andrei P. Works from CSV exports, or from live data through a remote server that you sign in to. Both skills only read data. The server also has tools that change ads and budgets, publish, delete and schedule reports; the README says who runs it and what it can do.",
   "author": {
