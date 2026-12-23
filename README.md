@@ -1,10 +1,10 @@
-# Weekly Ads Report for Ryze AI (Unofficial)
+# Weekly Ads Report for Ryze AI by Andrei P. (Unofficial)
 
 Ask Claude how your ads did last week and get a clear answer. This plugin compares the last full week with the week before, shows which campaigns changed the most, and drafts a short update for a client or manager.
 
-It works with CSV exports, or with live data through the Ryze AI connector.
+It works with CSV exports, or with live data from ad accounts connected in Ryze AI.
 
-**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. The connector it uses is run by Ryze AI. The Ryze AI name and the logo in the icon belong to Ryze AI.
+**Who makes it.** This is an unofficial plugin made by Andrei P. It is not an official Ryze AI release. It connects to a server that Ryze AI runs. The Ryze AI name and the logo in the icon belong to Ryze AI.
 
 ## Skills
 
@@ -22,25 +22,26 @@ Both skills only read data. They do not create, change, pause or delete anything
 
 ## How it connects
 
-The plugin includes one remote connector, `https://connector.get-ryze.ai/mcp`. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the connector, and the connector reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, which Ryze AI runs. In this plugin it is called `andrei-p-ryze`. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
-## What the Ryze AI connector can do
+## What the server can do
 
-This plugin adds the full Ryze AI connector, not a read-only version of it. The connector has tools that can act in your accounts. The skills in this plugin do not use them, but they are available to Claude once you sign in, so you should know about them. Which tools you see depends on the platforms connected in your Ryze AI workspace.
+The server has more tools than this plugin needs. The skills in this plugin do not use the tools that change things, but Claude can see them once you sign in, so here is what they do. They work only on platforms you connected in Ryze AI.
 
-- **Read:** campaigns, spend, results and other data from connected ad, analytics, store and business accounts.
-- **Create and change:** create and edit campaigns, ads, budgets, bids and audiences, pause or enable them, apply Google Ads recommendations, upload images, and upload customer lists to Google Ads audiences. It can also change data in other connected apps, such as a store or a CRM.
-- **Spend money:** start ad campaigns and raise budgets, which spends money on your ad accounts. It can launch campaigns that Ryze AI manages for a monthly fee, and set up an ad account owned by Ryze AI, where ad spend plus a fee is charged to the card on your Ryze AI plan.
-- **Refund money and change accounting records:** issue refunds in a connected Shopify or eBay store, and create, void or delete records in connected accounting software such as QuickBooks.
-- **Send:** send email from a connected Gmail or Outlook mailbox, send email campaigns from a connected marketing app such as Mailchimp, send text messages from a connected phone system such as Dialpad or Quo, and send calendar invitations.
-- **Publish:** publish or schedule posts on connected social accounts such as Facebook, Instagram, LinkedIn, TikTok, YouTube, Threads and X, publish posts and public review replies on a Google Business Profile, publish website content, and publish a Google Tag Manager version, which changes your live site.
-- **Delete:** permanently remove campaigns, ads and other items from Google Ads and Meta Ads, and delete records and content in other connected apps and in your Ryze AI workspace. Many deletions cannot be undone.
-- **Change access:** create links that connect more accounts to your workspace, and add or invite people in some connected apps, such as an outside collaborator in CompanyCam.
-- **Use a browser and run automations:** open web pages in a browser hosted by Ryze AI, click, fill in and submit forms on sites where you signed in, create a link that lets the person who opens it control that browser, and create automations that keep running on a schedule or trigger.
+- **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
+- **Change ads:** turn campaigns, ad groups, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
+- **Spend money:** turning on a campaign or raising a budget spends money on your ad account. The server can also launch, change, pause and resume campaigns that Ryze AI manages, which spend your ad budget and carry a Ryze AI fee.
+- **Publish and edit content:** publish WordPress drafts and edit live WordPress posts and pages, edit Shopify product, collection, page and article texts, and submit a sitemap to Search Console.
+- **Edit Google Drive files:** create Google Sheets and Docs, and add or replace content in them.
+- **Delete:** delete or archive campaigns, ad groups or ad sets, and ads on Meta, TikTok and LinkedIn, remove Google Ads and Microsoft Ads keywords, remove images and texts from Google Ads asset groups, move WordPress posts and pages to the trash, and delete sitemaps and scheduled reports. Some of these cannot be undone.
+- **Send and schedule:** create scheduled tasks that Ryze AI runs on its own and emails the result, and send feedback to the Ryze AI team.
+- **Change access:** create a one-time link that connects another platform to your Ryze AI workspace.
+
+It has no tools that control a web browser.
 
 **How to stay in control.** The skills tell Claude to use only the read tools, but that is an instruction, not a technical lock. To be safe:
 
-- In Claude, open the settings of the Ryze AI connector and block the tools you do not want, or have Claude ask before using them.
+- In Claude, open the settings of this connector and block the tools you do not want, or have Claude ask before using them.
 - Connect only the platforms you need for the report.
 - Use CSV exports if you do not want to connect anything.
 
@@ -54,11 +55,10 @@ This plugin adds the full Ryze AI connector, not a read-only version of it. The 
 ## Support and policies
 
 - Questions about this plugin: https://github.com/andreworia/ryze-weekly-ads-report/issues
-- Connector setup guide by Ryze AI: https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp
-- Ryze AI privacy policy, which covers data sent through the connector: https://www.get-ryze.ai/privacy
+- Ryze AI privacy policy, which covers data sent to its server: https://www.get-ryze.ai/privacy
 - Ryze AI terms: https://www.get-ryze.ai/terms-of-use
 
-The plugin itself has no server, no scripts, no hooks and no tracking, and it stores nothing.
+The plugin itself has no scripts, no hooks and no tracking, and it stores nothing.
 
 ## License
 

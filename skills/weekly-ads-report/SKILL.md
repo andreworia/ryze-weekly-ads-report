@@ -15,24 +15,24 @@ Show what happened in the user's ad accounts last week, what changed from the we
 
 ## Tools this skill may use
 
-The Ryze AI connector also has tools that change campaigns, spend or refund money, send messages, publish, delete, and invite people. This skill does not need them.
+The connected Ryze AI server also has tools that change ads and budgets, publish, delete and schedule tasks. This skill does not need them.
 
-- **Use only:** `native__get_workspaces`, `native__list_connections`, `native__get_provider_docs`, `native__read_tool_output`, and the read tools of connected ad platforms, such as `google_ads__read`.
-- **Never use while making the report:** any tool that writes, deletes, launches or updates a campaign, sets up an ad account, sends, publishes, opens a browser, or creates an automation.
+- **Use only read tools:** `ryze_list_workspaces`, `ryze_list_connections`, and tools of the ad platforms whose names contain `_list_` or `_get_`, such as `google_ads_list_accounts`, `google_ads_get_performance`, `meta_ads_list_ad_accounts` and `meta_ads_get_performance`.
+- **Never use while making the report:** any tool that sets, updates, adds, applies, dismisses, uploads, creates, removes, archives, deletes, publishes, launches or schedules something.
 - If the user asks for a change after reading the report, treat it as a separate request. Say exactly what would change and what it would cost, and wait for a clear yes.
 
 ## Choose the data source
 
-- **Files.** If the user attached exports, use them and skip the connector.
-- **Live data.** If the Ryze connector is signed in, use it.
+- **Files.** If the user attached exports, use them and do not call the server.
+- **Live data.** If the Ryze AI server is signed in, use it.
 - **Neither.** Offer both options in one sentence and let the user choose.
 
 ## Workflow with live data
 
-1. **See what is connected.** Call `native__list_connections`. If there is more than one workspace, call `native__get_workspaces` first and ask which one to use. Keep the connected ad platforms, such as Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and Reddit Ads. If a connection lists default accounts, use those.
-2. **Confirm the scope.** If more than one account is possible on a platform, ask which one to report on.
-3. **Pull both weeks.** For each platform, use the connector's read tools only. Their names start with the platform, such as `google_ads`. Read the tool's description for the arguments it needs. For each campaign get spend, impressions, clicks, conversions and conversion value for each of the two weeks.
-4. **Check the numbers.** Google Ads returns cost in micros, so divide by 1,000,000. Note the currency and the time zone of each account.
+1. **See what is connected.** Call `ryze_list_connections`. If there is more than one workspace, call `ryze_list_workspaces` first and ask which one to use. Keep the connected ad platforms: Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads.
+2. **Confirm the scope.** List the accounts of each platform, for example with `google_ads_list_accounts`. If more than one is possible, ask which one to report on.
+3. **Pull both weeks.** For each platform, call its performance tool, such as `google_ads_get_performance`, once for each week. Read the tool's description for the arguments it needs. For each campaign get spend, impressions, clicks, conversions and conversion value for each of the two weeks.
+4. **Check the numbers.** Note the currency of each account, and the time zone when it is returned. If a result says it is incomplete or truncated, ask for a smaller part of the data. Do not treat missing rows as zero.
 
 ## Workflow with files
 
@@ -63,4 +63,4 @@ Do not add conversions from different platforms into one total. Each platform co
 
 - A campaign with fewer than 10 conversions in a week swings a lot by chance. Say so before drawing a conclusion from it.
 - Conversions for the last few days can still rise, because some are reported late. Mention it when the week ended less than three days ago.
-- If no ad platform is connected in Ryze, point the user to https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp or ask for exports.
+- If no ad platform is connected in Ryze AI, tell the user to connect one in their Ryze AI workspace, or ask for exports.

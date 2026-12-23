@@ -9,8 +9,8 @@ Write a short message about last week's ads for someone who does not work in the
 
 ## Before you start
 
-- This skill writes a draft in the chat. Never send or publish it, even if a connected tool could, such as an email or messaging tool of the Ryze AI connector. The user copies it and sends it.
-- This skill does not call any connector tools.
+- This skill writes a draft in the chat. Never send or publish it, even if a connected tool could. The user copies it and sends it.
+- This skill does not call any server tools.
 - Use numbers from a report in this conversation or from files the user gives. If there are none, run the `weekly-ads-report` skill first.
 - Ask who will read the update only if it changes the content, for example a client who cares about leads and not sales.
 
