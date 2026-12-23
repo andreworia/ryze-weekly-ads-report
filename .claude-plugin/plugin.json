@@ -1,18 +1,17 @@
 {
   "name": "ryze-weekly-ads-report",
-  "displayName": "Weekly Ads Report by Ryze AI",
-  "version": "1.0.0",
-  "description": "Weekly ads report for Claude from Ryze AI. Compares last week with the week before across Google Ads, Meta Ads and other ad platforms, explains what changed, and drafts a short update for a client or manager. Works from live data through the Ryze connector or from CSV exports. The skills only read data and never change an ad account.",
+  "displayName": "Weekly Ads Report for Ryze AI (Unofficial)",
+  "version": "1.0.1",
+  "description": "Unofficial plugin by Andrei P. Compares last week's ads with the week before and drafts a short update for a client or manager, from CSV exports or live data through the Ryze AI connector. Both skills only read data. The connector itself can also send messages, publish, delete, spend or refund money, and invite people in the accounts you connect; the README lists what it can do.",
   "author": {
     "name": "Andrei P.",
-    "url": "https://www.get-ryze.ai"
+    "url": "https://github.com/andreworia"
   },
-  "homepage": "https://www.get-ryze.ai",
+  "homepage": "https://github.com/andreworia/ryze-weekly-ads-report",
   "repository": "https://github.com/andreworia/ryze-weekly-ads-report",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
-  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
-  "supportUrl": "https://help.get-ryze.ai/",
-  "documentationUrl": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+  "supportUrl": "https://github.com/andreworia/ryze-weekly-ads-report/issues",
+  "documentationUrl": "https://github.com/andreworia/ryze-weekly-ads-report#readme",
   "license": "MIT",
   "icon": "assets/icon.png",
   "keywords": ["weekly-report", "ads-reporting", "google-ads", "meta-ads", "paid-media", "ppc", "client-reporting"],

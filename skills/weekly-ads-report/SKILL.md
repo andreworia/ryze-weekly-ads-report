@@ -9,9 +9,17 @@ Show what happened in the user's ad accounts last week, what changed from the we
 
 ## Before you start
 
-- This skill only reads data. Never create, edit, pause or delete anything in an ad account while using it.
+- This skill only reads data. See "Tools this skill may use" below.
 - Use the last full week, Monday to Sunday, and the full week before it. Use other dates if the user asks. State the exact dates in the report.
 - Do not estimate numbers that were not returned. Write "not available" instead.
+
+## Tools this skill may use
+
+The Ryze AI connector also has tools that change campaigns, spend or refund money, send messages, publish, delete, and invite people. This skill does not need them.
+
+- **Use only:** `native__get_workspaces`, `native__list_connections`, `native__get_provider_docs`, `native__read_tool_output`, and the read tools of connected ad platforms, such as `google_ads__read`.
+- **Never use while making the report:** any tool that writes, deletes, launches or updates a campaign, sets up an ad account, sends, publishes, opens a browser, or creates an automation.
+- If the user asks for a change after reading the report, treat it as a separate request. Say exactly what would change and what it would cost, and wait for a clear yes.
 
 ## Choose the data source
 
@@ -21,7 +29,7 @@ Show what happened in the user's ad accounts last week, what changed from the we
 
 ## Workflow with live data
 
-1. **See what is connected.** Call `native__list_connections`. Keep the connected ad platforms, such as Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and Reddit Ads. If a connection lists default accounts, use those.
+1. **See what is connected.** Call `native__list_connections`. If there is more than one workspace, call `native__get_workspaces` first and ask which one to use. Keep the connected ad platforms, such as Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and Reddit Ads. If a connection lists default accounts, use those.
 2. **Confirm the scope.** If more than one account is possible on a platform, ask which one to report on.
 3. **Pull both weeks.** For each platform, use the connector's read tools only. Their names start with the platform, such as `google_ads`. Read the tool's description for the arguments it needs. For each campaign get spend, impressions, clicks, conversions and conversion value for each of the two weeks.
 4. **Check the numbers.** Google Ads returns cost in micros, so divide by 1,000,000. Note the currency and the time zone of each account.
