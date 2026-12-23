@@ -15,7 +15,7 @@ Show what happened in the user's ad accounts last week, what changed from the we
 
 ## Tools this skill may use
 
-The connected Ryze AI server also has tools that change ads and budgets, publish, delete and schedule tasks. This skill does not need them.
+The connected server also has tools that change ads and budgets, publish, delete and schedule tasks. This skill does not need them.
 
 - **Use only read tools:** `ryze_list_workspaces`, `ryze_list_connections`, and tools of the ad platforms whose names contain `_list_` or `_get_`, such as `google_ads_list_accounts`, `google_ads_get_performance`, `meta_ads_list_ad_accounts` and `meta_ads_get_performance`.
 - **Never use while making the report:** any tool that sets, updates, adds, applies, dismisses, uploads, creates, removes, archives, deletes, publishes, launches or schedules something.
@@ -24,7 +24,7 @@ The connected Ryze AI server also has tools that change ads and budgets, publish
 ## Choose the data source
 
 - **Files.** If the user attached exports, use them and do not call the server.
-- **Live data.** If the Ryze AI server is signed in, use it.
+- **Live data.** If the connected server is signed in, use it.
 - **Neither.** Offer both options in one sentence and let the user choose.
 
 ## Workflow with live data
@@ -63,4 +63,4 @@ Do not add conversions from different platforms into one total. Each platform co
 
 - A campaign with fewer than 10 conversions in a week swings a lot by chance. Say so before drawing a conclusion from it.
 - Conversions for the last few days can still rise, because some are reported late. Mention it when the week ended less than three days ago.
-- If no ad platform is connected in Ryze AI, tell the user to connect one in their Ryze AI workspace, or ask for exports.
+- If no ad platform is connected, tell the user to connect one in their workspace on the server's website, or ask for exports.

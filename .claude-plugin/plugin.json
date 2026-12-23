@@ -1,15 +1,15 @@
 {
-  "name": "ryze-weekly-ads-report",
-  "displayName": "Weekly Ads Report (works with Ryze AI)",
-  "version": "1.0.3",
-  "description": "Unofficial plugin by Andrei P. that works with Ryze AI. It compares last week's ads with the week before and drafts a short update for a client or manager, from CSV exports or live data. Both skills only read data. The connected server also has tools that change ads and budgets, publish, delete and schedule reports; the README lists them.",
+  "name": "andrei-p-weekly-ads-report",
+  "displayName": "Weekly Ads Report by Andrei P.",
+  "version": "1.0.4",
+  "description": "Compares last week's ads with the week before and drafts a short update for a client or manager. Made by Andrei P. Works from CSV exports, or from live data through a remote server that you sign in to. Both skills only read data. The server also has tools that change ads and budgets, publish, delete and schedule reports; the README says who runs it and what it can do.",
   "author": {
     "name": "Andrei P.",
     "url": "https://github.com/andreworia"
   },
   "homepage": "https://github.com/andreworia/ryze-weekly-ads-report",
   "repository": "https://github.com/andreworia/ryze-weekly-ads-report",
-  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "privacyPolicyUrl": "https://github.com/andreworia/ryze-weekly-ads-report#privacy",
   "supportUrl": "https://github.com/andreworia/ryze-weekly-ads-report/issues",
   "documentationUrl": "https://github.com/andreworia/ryze-weekly-ads-report#readme",
   "license": "MIT",
