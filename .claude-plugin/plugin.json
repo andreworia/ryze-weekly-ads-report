@@ -13,7 +13,6 @@
   "supportUrl": "https://github.com/andreworia/ryze-weekly-ads-report/issues",
   "documentationUrl": "https://github.com/andreworia/ryze-weekly-ads-report#readme",
   "license": "MIT",
-  "icon": "assets/icon.png",
   "keywords": ["weekly-report", "ads-reporting", "google-ads", "meta-ads", "paid-media", "ppc", "client-reporting"],
   "skills": "./skills",
   "mcpServers": {
